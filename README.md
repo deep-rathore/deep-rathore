@@ -40,7 +40,7 @@ Full-stack application with authentication and CRUD functionality.
 
 ## 📫 Contact
 - 📧 Email: [rathore230788@gmail.com](mailto:rathore230788@gmail.com)  
-- 💼 LinkedIn: (Add your profile link)
+- 💼 LinkedIn: [linkedin.com/in/deep-rathore](https://www.linkedin.com/in/deep-rathore/)
 
 ---
 
